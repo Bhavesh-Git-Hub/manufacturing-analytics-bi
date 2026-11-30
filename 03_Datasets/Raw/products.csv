@@ -1,0 +1,11 @@
+product_id,product_name,base_price_inr,unit_weight_tonnes,nominal_batch_units
+1,Fly ash brick 225x100x75,6.5,0.0028,1500
+2,Fly ash brick 225x90x75,6,0.0025,1600
+3,Frog brick pond ash,7,0.003,1400
+4,Solid block 4 inch,28,0.009,450
+5,Solid block 6 inch,40,0.014,320
+6,Solid block 8 inch,52,0.019,240
+7,Rectangular paver M30 60mm,12,0.003,1000
+8,Uni paver 80mm,18,0.0045,750
+9,Hexagon paver 60mm,15,0.0035,850
+10,Grass grid paver 80mm,42,0.01,350

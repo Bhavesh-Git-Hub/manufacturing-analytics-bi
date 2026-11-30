@@ -1,0 +1,801 @@
+customer_id,customer_name,first_purchase_date,last_purchase_date,recency_days,frequency,monetary_value,r_score,f_score,m_score,rfm_score,customer_segment
+275,Sample Customer 0275,2024-07-31,2026-06-16,15,15,209645.4,3,1,1,311,Regular Customers
+779,Sample Customer 0779,2024-07-09,2026-06-24,7,20,234179.48,4,1,1,411,Recent Customers
+16,Sample Customer 0016,2024-08-30,2026-05-19,43,17,237798.2,1,1,1,111,Lost Customers
+365,Sample Customer 0365,2024-07-02,2026-05-20,42,18,259086.37,1,1,1,111,Lost Customers
+395,Sample Customer 0395,2024-07-15,2026-05-28,34,17,268034.64,2,1,1,211,Regular Customers
+75,Sample Customer 0075,2024-08-08,2026-06-22,9,16,269851.19,4,1,1,411,Recent Customers
+48,Sample Customer 0048,2024-10-09,2026-06-25,6,21,273669.92,4,1,1,411,Recent Customers
+198,Sample Customer 0198,2024-08-27,2026-06-19,12,15,284879.29,4,1,1,411,Recent Customers
+251,Sample Customer 0251,2024-07-30,2026-05-14,48,19,289908.4,1,1,1,111,Lost Customers
+448,Sample Customer 0448,2024-09-11,2026-06-01,30,24,300026.1,2,1,1,211,Regular Customers
+394,Sample Customer 0394,2024-07-05,2026-06-05,26,19,308613.7,2,1,1,211,Regular Customers
+317,Sample Customer 0317,2024-08-21,2026-03-02,121,21,308762.54,1,1,1,111,Lost Customers
+56,Sample Customer 0056,2024-07-05,2026-06-30,1,23,308790.84,5,1,1,511,Recent Customers
+209,Sample Customer 0209,2024-07-11,2026-05-14,48,25,316660.83,1,1,1,111,Lost Customers
+627,Sample Customer 0627,2024-07-24,2026-05-16,46,18,316992.73,1,1,1,111,Lost Customers
+372,Sample Customer 0372,2024-08-19,2026-06-10,21,24,317632.39,3,1,1,311,Regular Customers
+35,Sample Customer 0035,2024-08-16,2026-06-22,9,24,317798.53,4,1,1,411,Recent Customers
+221,Sample Customer 0221,2024-07-18,2026-05-21,41,19,317818.9,1,1,1,111,Lost Customers
+121,Sample Customer 0121,2024-07-22,2026-06-06,25,20,319580.99,2,1,1,211,Regular Customers
+262,Sample Customer 0262,2024-07-03,2026-06-15,16,26,321476.02,3,1,1,311,Regular Customers
+540,Sample Customer 0540,2024-07-26,2026-06-11,20,19,322533.25,3,1,1,311,Regular Customers
+191,Sample Customer 0191,2024-08-27,2026-06-18,13,25,322727.24,4,1,1,411,Recent Customers
+247,Sample Customer 0247,2024-08-03,2026-06-23,8,18,322952.52,4,1,1,411,Recent Customers
+114,Sample Customer 0114,2024-07-25,2026-06-25,6,21,323444.02,4,1,1,411,Recent Customers
+69,Sample Customer 0069,2024-07-17,2026-04-03,89,20,326029.43,1,1,1,111,Lost Customers
+3,Sample Customer 0003,2024-08-21,2026-05-23,39,23,327773.6,1,1,1,111,Lost Customers
+584,Sample Customer 0584,2024-08-23,2026-05-07,55,22,330277.65,1,1,1,111,Lost Customers
+470,Sample Customer 0470,2024-07-24,2026-06-13,18,22,332925.45,3,1,1,311,Regular Customers
+525,Sample Customer 0525,2024-07-09,2026-04-20,72,23,333118.54,1,1,1,111,Lost Customers
+440,Sample Customer 0440,2024-07-16,2026-04-11,81,20,333893.89,1,1,1,111,Lost Customers
+776,Sample Customer 0776,2024-07-25,2026-06-09,22,21,334190.11,3,1,1,311,Regular Customers
+474,Sample Customer 0474,2024-07-13,2026-06-04,27,21,336565.2,2,1,1,211,Regular Customers
+53,Sample Customer 0053,2024-07-10,2026-06-22,9,24,337532.02,4,1,1,411,Recent Customers
+557,Sample Customer 0557,2024-07-02,2026-06-17,14,23,338022.72,3,1,1,311,Regular Customers
+41,Sample Customer 0041,2024-07-12,2026-06-18,13,26,339687.8,3,1,1,311,Regular Customers
+43,Sample Customer 0043,2024-07-05,2026-06-15,16,21,342021.42,3,1,1,311,Regular Customers
+746,Sample Customer 0746,2024-07-16,2026-06-25,6,22,344890.69,5,1,1,511,Recent Customers
+520,Sample Customer 0520,2024-07-12,2026-05-26,36,27,345602.97,2,2,1,221,Regular Customers
+59,Sample Customer 0059,2024-07-10,2026-05-20,42,24,345698.24,1,1,1,111,Lost Customers
+237,Sample Customer 0237,2024-07-17,2026-05-29,33,20,345851.93,2,1,1,211,Regular Customers
+598,Sample Customer 0598,2024-09-03,2026-04-25,67,21,347588.29,1,1,1,111,Lost Customers
+690,Sample Customer 0690,2024-07-30,2026-06-30,1,33,348839.12,5,4,1,541,Loyal Customers
+775,Sample Customer 0775,2024-07-08,2026-06-27,4,23,349278.4,5,1,1,511,Recent Customers
+413,Sample Customer 0413,2024-07-08,2026-06-25,6,23,349767.67,5,1,1,511,Recent Customers
+777,Sample Customer 0777,2024-10-18,2026-06-12,19,21,350752.0,3,1,1,311,Regular Customers
+781,Sample Customer 0781,2024-08-07,2026-06-25,6,23,353322.56,5,1,1,511,Recent Customers
+100,Sample Customer 0100,2024-10-03,2026-06-16,15,21,353656.33,3,1,1,311,Regular Customers
+130,Sample Customer 0130,2024-07-05,2026-06-26,5,20,354471.64,5,1,1,511,Recent Customers
+666,Sample Customer 0666,2024-08-09,2026-06-03,28,21,355177.49,2,1,1,211,Regular Customers
+633,Sample Customer 0633,2024-07-11,2026-06-30,1,21,357574.96,5,1,1,511,Recent Customers
+57,Sample Customer 0057,2024-08-08,2026-06-01,30,20,360539.05,2,1,1,211,Regular Customers
+133,Sample Customer 0133,2024-07-04,2026-03-27,96,26,360698.28,1,1,1,111,Lost Customers
+414,Sample Customer 0414,2024-07-03,2026-06-20,11,23,361646.39,4,1,1,411,Recent Customers
+373,Sample Customer 0373,2024-07-11,2026-05-23,39,24,362623.91,2,1,1,211,Regular Customers
+405,Sample Customer 0405,2024-07-09,2026-01-17,165,26,365367.14,1,2,1,121,Lost Customers
+37,Sample Customer 0037,2024-08-10,2026-05-16,46,26,365424.23,1,1,1,111,Lost Customers
+255,Sample Customer 0255,2024-07-10,2026-05-04,58,25,365962.19,1,1,1,111,Lost Customers
+261,Sample Customer 0261,2024-08-03,2026-06-24,7,23,366145.77,4,1,1,411,Recent Customers
+122,Sample Customer 0122,2024-07-27,2026-06-29,2,23,366656.11,5,1,1,511,Recent Customers
+112,Sample Customer 0112,2024-07-22,2026-06-24,7,26,366963.98,4,1,1,411,Recent Customers
+784,Sample Customer 0784,2024-08-28,2026-05-25,37,23,367482.48,2,1,1,211,Regular Customers
+42,Sample Customer 0042,2024-07-15,2026-06-11,20,28,367793.01,3,2,1,321,Regular Customers
+553,Sample Customer 0553,2024-07-08,2026-06-23,8,27,369022.45,4,2,1,421,Potential Loyalists
+412,Sample Customer 0412,2024-07-01,2026-06-16,15,24,370310.52,3,1,1,311,Regular Customers
+581,Sample Customer 0581,2024-07-27,2026-06-01,30,23,373081.43,2,1,1,211,Regular Customers
+481,Sample Customer 0481,2024-07-05,2026-06-17,14,25,373304.08,3,1,1,311,Regular Customers
+464,Sample Customer 0464,2024-11-02,2026-06-22,9,26,374170.77,4,2,1,421,Potential Loyalists
+377,Sample Customer 0377,2024-07-17,2026-06-29,2,21,375043.34,5,1,1,511,Recent Customers
+429,Sample Customer 0429,2024-09-07,2026-05-26,36,27,375219.36,2,2,1,221,Regular Customers
+526,Sample Customer 0526,2024-07-11,2026-05-07,55,24,375390.42,1,1,1,111,Lost Customers
+517,Sample Customer 0517,2024-07-11,2026-06-20,11,22,376368.13,4,1,1,411,Recent Customers
+663,Sample Customer 0663,2024-08-20,2026-06-30,1,23,378023.95,5,1,1,511,Recent Customers
+383,Sample Customer 0383,2024-07-27,2026-05-02,60,28,378547.69,1,2,1,121,Lost Customers
+744,Sample Customer 0744,2024-08-16,2026-06-10,21,28,379804.55,3,2,1,321,Regular Customers
+109,Sample Customer 0109,2024-07-09,2026-06-18,13,31,383073.46,4,3,1,431,Potential Loyalists
+686,Sample Customer 0686,2024-07-09,2026-05-21,41,26,384151.06,1,2,1,121,Lost Customers
+556,Sample Customer 0556,2024-07-06,2026-05-14,48,23,384858.77,1,1,1,111,Lost Customers
+49,Sample Customer 0049,2024-09-18,2026-06-29,2,26,384880.82,5,1,1,511,Recent Customers
+86,Sample Customer 0086,2024-07-15,2026-04-25,67,26,387085.49,1,1,1,111,Lost Customers
+442,Sample Customer 0442,2024-07-29,2026-06-23,8,24,387481.96,4,1,1,411,Recent Customers
+46,Sample Customer 0046,2024-08-12,2026-05-19,43,22,387919.76,1,1,1,111,Lost Customers
+502,Sample Customer 0502,2024-07-06,2026-05-15,47,24,388247.63,1,1,1,111,Lost Customers
+20,Sample Customer 0020,2024-07-04,2026-04-11,81,17,388333.74,1,1,1,111,Lost Customers
+230,Sample Customer 0230,2024-07-24,2026-05-26,36,23,388762.55,2,1,1,211,Regular Customers
+490,Sample Customer 0490,2024-08-24,2026-06-06,25,22,389262.66,2,1,1,211,Regular Customers
+728,Sample Customer 0728,2024-07-03,2026-06-04,27,24,389359.12,2,1,1,211,Regular Customers
+545,Sample Customer 0545,2024-07-11,2026-06-23,8,22,389906.23,4,1,1,411,Recent Customers
+137,Sample Customer 0137,2024-07-10,2026-05-28,34,27,390438.37,2,2,1,221,Regular Customers
+402,Sample Customer 0402,2024-07-13,2026-06-03,28,27,390895.99,2,2,1,221,Regular Customers
+173,Sample Customer 0173,2024-07-06,2026-04-18,74,25,392023.13,1,1,1,111,Lost Customers
+159,Sample Customer 0159,2024-07-03,2026-06-01,30,29,392606.03,2,2,1,221,Regular Customers
+538,Sample Customer 0538,2024-07-26,2026-06-12,19,22,393708.15,3,1,1,311,Regular Customers
+280,Sample Customer 0280,2024-10-24,2026-04-24,68,25,394029.33,1,1,1,111,Lost Customers
+359,Sample Customer 0359,2024-08-01,2026-06-23,8,28,397138.6,4,2,1,421,Potential Loyalists
+399,Sample Customer 0399,2024-07-17,2026-06-23,8,28,397385.3,4,2,1,421,Potential Loyalists
+235,Sample Customer 0235,2024-07-23,2026-06-13,18,25,397475.33,3,1,1,311,Regular Customers
+706,Sample Customer 0706,2024-07-13,2026-02-26,125,21,398580.11,1,1,1,111,Lost Customers
+227,Sample Customer 0227,2024-07-04,2026-06-16,15,25,398770.41,3,1,1,311,Regular Customers
+406,Sample Customer 0406,2024-07-06,2026-05-15,47,24,399250.21,1,1,1,111,Lost Customers
+10,Sample Customer 0010,2024-07-10,2026-06-03,28,28,400494.52,2,2,1,221,Regular Customers
+161,Sample Customer 0161,2024-07-18,2026-06-06,25,23,400621.34,2,1,1,211,Regular Customers
+206,Sample Customer 0206,2024-07-24,2026-05-14,48,25,400806.93,1,1,1,111,Lost Customers
+438,Sample Customer 0438,2024-08-29,2026-06-11,20,24,401297.71,3,1,1,311,Regular Customers
+444,Sample Customer 0444,2024-08-13,2026-06-10,21,28,401332.07,3,2,1,321,Regular Customers
+323,Sample Customer 0323,2024-07-02,2026-06-03,28,28,402319.59,2,2,1,221,Regular Customers
+588,Sample Customer 0588,2024-07-02,2026-06-01,30,28,402556.28,2,2,1,221,Regular Customers
+407,Sample Customer 0407,2024-07-23,2026-03-25,98,24,402737.42,1,1,1,111,Lost Customers
+417,Sample Customer 0417,2024-07-31,2026-06-13,18,23,405460.68,3,1,1,311,Regular Customers
+324,Sample Customer 0324,2024-07-25,2026-06-29,2,27,405544.44,5,2,1,521,Potential Loyalists
+129,Sample Customer 0129,2024-07-04,2026-04-03,89,26,406353.23,1,1,1,111,Lost Customers
+352,Sample Customer 0352,2024-07-03,2026-05-30,32,28,406752.99,2,2,1,221,Regular Customers
+241,Sample Customer 0241,2024-08-01,2026-06-20,11,28,407175.07,4,2,1,421,Potential Loyalists
+761,Sample Customer 0761,2024-09-04,2026-05-30,32,20,407441.01,2,1,1,211,Regular Customers
+559,Sample Customer 0559,2024-11-21,2026-06-26,5,28,407501.23,5,2,1,521,Potential Loyalists
+498,Sample Customer 0498,2024-07-04,2026-05-14,48,28,407695.62,1,2,1,121,Lost Customers
+439,Sample Customer 0439,2024-07-06,2026-06-15,16,22,408851.42,3,1,1,311,Regular Customers
+528,Sample Customer 0528,2024-07-19,2026-06-27,4,24,409423.27,5,1,1,511,Recent Customers
+265,Sample Customer 0265,2024-07-23,2026-06-17,14,29,409958.66,3,2,1,321,Regular Customers
+30,Sample Customer 0030,2024-09-30,2026-06-09,22,23,410226.31,3,1,1,311,Regular Customers
+200,Sample Customer 0200,2024-10-01,2026-05-29,33,25,410403.59,2,1,1,211,Regular Customers
+150,Sample Customer 0150,2024-07-04,2026-06-09,22,26,410610.96,3,1,1,311,Regular Customers
+182,Sample Customer 0182,2024-07-03,2026-05-19,43,29,410767.92,1,2,1,121,Lost Customers
+629,Sample Customer 0629,2024-07-19,2026-05-04,58,31,410894.8,1,3,1,131,At Risk
+321,Sample Customer 0321,2024-07-15,2026-05-12,50,23,411642.28,1,1,1,111,Lost Customers
+32,Sample Customer 0032,2024-07-25,2026-03-14,109,27,412065.13,1,2,1,121,Lost Customers
+378,Sample Customer 0378,2024-07-11,2026-06-25,6,25,412652.57,5,1,1,511,Recent Customers
+471,Sample Customer 0471,2024-08-17,2026-05-11,51,26,412689.54,1,2,1,121,Lost Customers
+416,Sample Customer 0416,2024-07-27,2026-05-22,40,21,412769.55,1,1,1,111,Lost Customers
+585,Sample Customer 0585,2024-07-12,2026-05-18,44,27,412824.27,1,2,1,121,Lost Customers
+495,Sample Customer 0495,2024-09-12,2026-06-30,1,27,414523.4,5,2,1,521,Potential Loyalists
+587,Sample Customer 0587,2024-07-19,2026-04-04,88,25,415622.57,1,1,1,111,Lost Customers
+659,Sample Customer 0659,2024-07-15,2026-06-26,5,25,415958.37,5,1,1,511,Recent Customers
+488,Sample Customer 0488,2024-07-06,2026-05-20,42,25,416493.62,1,1,1,111,Lost Customers
+725,Sample Customer 0725,2024-07-03,2026-06-11,20,32,416881.06,3,4,1,341,Loyal Customers
+703,Sample Customer 0703,2024-08-09,2026-06-22,9,25,417188.33,4,1,1,411,Recent Customers
+714,Sample Customer 0714,2024-07-01,2026-05-23,39,24,417202.23,2,1,1,211,Regular Customers
+716,Sample Customer 0716,2024-07-15,2026-06-04,27,25,417593.08,2,1,1,211,Regular Customers
+300,Sample Customer 0300,2024-07-31,2026-06-16,15,25,417633.43,3,1,1,311,Regular Customers
+346,Sample Customer 0346,2024-08-07,2026-06-20,11,28,417991.4,4,2,1,421,Potential Loyalists
+532,Sample Customer 0532,2024-07-11,2026-06-02,29,23,418129.32,2,1,1,211,Regular Customers
+294,Sample Customer 0294,2024-07-08,2026-06-15,16,24,418247.96,3,1,1,311,Regular Customers
+533,Sample Customer 0533,2024-07-18,2026-06-03,28,28,418356.15,2,2,1,221,Regular Customers
+54,Sample Customer 0054,2024-07-04,2026-05-21,41,29,419442.4,1,2,1,121,Lost Customers
+290,Sample Customer 0290,2024-08-14,2026-05-11,51,26,419807.55,1,1,1,111,Lost Customers
+655,Sample Customer 0655,2024-07-10,2026-05-28,34,23,420329.87,2,1,1,211,Regular Customers
+674,Sample Customer 0674,2024-07-27,2026-06-30,1,26,420433.29,5,2,1,521,Potential Loyalists
+422,Sample Customer 0422,2024-07-24,2026-06-08,23,25,420457.12,2,1,1,211,Regular Customers
+621,Sample Customer 0621,2024-07-09,2026-06-26,5,25,421265.47,5,1,1,511,Recent Customers
+231,Sample Customer 0231,2024-07-01,2026-06-06,25,27,421479.24,2,2,1,221,Regular Customers
+549,Sample Customer 0549,2024-07-25,2026-06-27,4,29,421911.38,5,2,1,521,Potential Loyalists
+381,Sample Customer 0381,2024-07-04,2026-05-29,33,31,421946.52,2,3,1,231,At Risk
+789,Sample Customer 0789,2024-07-13,2026-06-06,25,25,422021.16,2,1,1,211,Regular Customers
+522,Sample Customer 0522,2024-07-05,2026-06-29,2,25,422529.01,5,1,1,511,Recent Customers
+500,Sample Customer 0500,2024-07-22,2026-06-23,8,26,423092.71,4,2,1,421,Potential Loyalists
+243,Sample Customer 0243,2024-08-24,2026-06-06,25,27,423491.37,2,2,1,221,Regular Customers
+51,Sample Customer 0051,2024-07-31,2026-06-20,11,29,423630.44,4,2,1,421,Potential Loyalists
+332,Sample Customer 0332,2024-10-04,2026-06-19,12,29,424323.7,4,2,1,421,Potential Loyalists
+396,Sample Customer 0396,2024-07-29,2026-06-29,2,29,424533.82,5,2,1,521,Potential Loyalists
+580,Sample Customer 0580,2024-07-23,2026-06-25,6,25,425520.63,5,1,1,511,Recent Customers
+99,Sample Customer 0099,2024-07-04,2026-06-25,6,26,425695.07,4,1,1,411,Recent Customers
+664,Sample Customer 0664,2024-07-15,2026-06-24,7,31,425989.08,4,3,2,432,Potential Loyalists
+428,Sample Customer 0428,2024-08-01,2026-06-26,5,28,427542.8,5,2,2,522,Potential Loyalists
+306,Sample Customer 0306,2024-07-29,2026-06-13,18,23,427759.05,3,1,2,312,Regular Customers
+18,Sample Customer 0018,2024-07-23,2026-05-30,32,25,428338.08,2,1,2,212,Regular Customers
+675,Sample Customer 0675,2024-07-05,2026-06-29,2,30,428712.85,5,3,2,532,Potential Loyalists
+680,Sample Customer 0680,2024-07-15,2026-06-29,2,24,428883.52,5,1,2,512,Recent Customers
+310,Sample Customer 0310,2024-09-13,2026-06-03,28,30,429509.41,2,3,2,232,At Risk
+279,Sample Customer 0279,2024-07-02,2026-05-27,35,25,431069.24,2,1,2,212,Regular Customers
+602,Sample Customer 0602,2024-07-25,2026-06-23,8,30,431655.58,4,3,2,432,Potential Loyalists
+668,Sample Customer 0668,2024-07-23,2026-05-28,34,30,431758.07,2,3,2,232,At Risk
+152,Sample Customer 0152,2024-09-14,2026-06-25,6,26,432926.51,4,1,2,412,Recent Customers
+539,Sample Customer 0539,2024-08-01,2026-06-24,7,26,432977.49,4,2,2,422,Potential Loyalists
+356,Sample Customer 0356,2024-08-05,2026-06-16,15,23,433005.89,3,1,2,312,Regular Customers
+453,Sample Customer 0453,2024-08-01,2026-06-24,7,26,433122.54,4,2,2,422,Potential Loyalists
+403,Sample Customer 0403,2024-07-01,2026-05-19,43,30,433189.59,1,3,2,132,At Risk
+189,Sample Customer 0189,2024-07-16,2026-05-21,41,28,434337.88,1,2,2,122,Lost Customers
+328,Sample Customer 0328,2024-07-10,2026-06-20,11,32,434728.7,4,3,2,432,Potential Loyalists
+268,Sample Customer 0268,2024-08-10,2026-05-06,56,25,434804.23,1,1,2,112,Lost Customers
+286,Sample Customer 0286,2024-07-17,2026-05-26,36,25,435253.33,2,1,2,212,Regular Customers
+117,Sample Customer 0117,2024-07-20,2026-06-27,4,29,435599.45,5,2,2,522,Potential Loyalists
+643,Sample Customer 0643,2024-07-24,2026-06-02,29,34,435781.73,2,4,2,242,Loyal Customers
+344,Sample Customer 0344,2024-07-09,2026-06-23,8,23,436026.32,4,1,2,412,Recent Customers
+211,Sample Customer 0211,2024-08-19,2026-06-15,16,24,436200.0,3,1,2,312,Regular Customers
+119,Sample Customer 0119,2024-08-28,2026-06-11,20,28,436248.49,3,2,2,322,Regular Customers
+546,Sample Customer 0546,2024-07-10,2026-05-02,60,29,437699.06,1,2,2,122,Lost Customers
+187,Sample Customer 0187,2024-08-09,2026-06-24,7,26,437767.05,4,1,2,412,Recent Customers
+250,Sample Customer 0250,2024-08-06,2026-06-02,29,30,438117.63,2,3,2,232,At Risk
+467,Sample Customer 0467,2024-09-02,2026-05-14,48,23,438345.51,1,1,2,112,Lost Customers
+9,Sample Customer 0009,2024-07-08,2026-06-19,12,26,438842.25,4,1,2,412,Recent Customers
+193,Sample Customer 0193,2024-08-07,2026-06-04,27,25,439020.31,2,1,2,212,Regular Customers
+713,Sample Customer 0713,2024-07-01,2026-06-20,11,25,439267.47,4,1,2,412,Recent Customers
+58,Sample Customer 0058,2024-08-31,2026-06-06,25,34,439390.23,2,4,2,242,Loyal Customers
+511,Sample Customer 0511,2024-07-06,2026-05-28,34,32,439631.59,2,3,2,232,At Risk
+333,Sample Customer 0333,2024-07-29,2026-06-27,4,27,439792.13,5,2,2,522,Potential Loyalists
+409,Sample Customer 0409,2024-07-15,2026-06-30,1,28,439916.05,5,2,2,522,Potential Loyalists
+157,Sample Customer 0157,2024-09-16,2026-05-28,34,31,440495.66,2,3,2,232,At Risk
+343,Sample Customer 0343,2024-09-02,2026-05-28,34,29,440602.99,2,2,2,222,Regular Customers
+76,Sample Customer 0076,2024-07-18,2026-06-16,15,28,440954.28,3,2,2,322,Regular Customers
+753,Sample Customer 0753,2024-07-03,2026-06-27,4,28,441127.08,5,2,2,522,Potential Loyalists
+797,Sample Customer 0797,2024-07-16,2026-06-13,18,30,441250.92,3,3,2,332,Regular Customers
+466,Sample Customer 0466,2024-09-03,2026-06-12,19,26,442440.23,3,2,2,322,Regular Customers
+641,Sample Customer 0641,2024-08-01,2026-06-01,30,29,442660.64,2,3,2,232,At Risk
+437,Sample Customer 0437,2024-07-12,2026-05-28,34,30,443124.89,2,3,2,232,At Risk
+216,Sample Customer 0216,2024-09-04,2026-06-29,2,32,443456.28,5,3,2,532,Potential Loyalists
+662,Sample Customer 0662,2024-07-02,2026-06-22,9,28,444517.03,4,2,2,422,Potential Loyalists
+552,Sample Customer 0552,2024-08-05,2026-06-23,8,31,445053.23,4,3,2,432,Potential Loyalists
+239,Sample Customer 0239,2024-07-02,2026-06-22,9,27,445632.88,4,2,2,422,Potential Loyalists
+708,Sample Customer 0708,2024-07-04,2026-06-24,7,26,445642.87,4,2,2,422,Potential Loyalists
+269,Sample Customer 0269,2024-08-03,2026-06-30,1,24,445678.24,5,1,2,512,Recent Customers
+599,Sample Customer 0599,2024-07-26,2026-06-06,25,26,446550.9,2,2,2,222,Regular Customers
+799,Sample Customer 0799,2024-08-13,2026-03-16,107,22,447158.24,1,1,2,112,Lost Customers
+19,Sample Customer 0019,2024-07-13,2026-05-30,32,32,447500.33,2,3,2,232,At Risk
+790,Sample Customer 0790,2024-07-09,2026-06-01,30,24,447622.6,2,1,2,212,Regular Customers
+434,Sample Customer 0434,2024-07-11,2026-04-29,63,31,448309.2,1,3,2,132,At Risk
+600,Sample Customer 0600,2024-07-17,2026-03-26,97,26,448531.9,1,2,2,122,Lost Customers
+529,Sample Customer 0529,2024-09-04,2026-05-30,32,24,448814.27,2,1,2,212,Regular Customers
+593,Sample Customer 0593,2024-07-01,2026-06-11,20,31,449202.94,3,3,2,332,Regular Customers
+163,Sample Customer 0163,2024-07-17,2026-06-17,14,27,449543.76,3,2,2,322,Regular Customers
+573,Sample Customer 0573,2024-07-04,2026-06-11,20,23,450218.35,3,1,2,312,Regular Customers
+702,Sample Customer 0702,2024-07-03,2026-05-11,51,27,450550.46,1,2,2,122,Lost Customers
+144,Sample Customer 0144,2024-07-17,2026-06-26,5,24,450759.61,5,1,2,512,Recent Customers
+174,Sample Customer 0174,2024-07-05,2026-06-26,5,25,451037.26,5,1,2,512,Recent Customers
+302,Sample Customer 0302,2024-07-05,2026-06-17,14,26,451065.25,3,1,2,312,Regular Customers
+555,Sample Customer 0555,2024-07-19,2026-04-07,85,27,451252.42,1,2,2,122,Lost Customers
+734,Sample Customer 0734,2024-08-08,2026-05-27,35,27,451539.98,2,2,2,222,Regular Customers
+510,Sample Customer 0510,2024-08-13,2026-06-05,26,33,452708.03,2,4,2,242,Loyal Customers
+244,Sample Customer 0244,2024-07-09,2026-05-30,32,27,453808.06,2,2,2,222,Regular Customers
+125,Sample Customer 0125,2024-07-02,2026-05-30,32,29,454358.72,2,2,2,222,Regular Customers
+445,Sample Customer 0445,2024-07-04,2026-06-29,2,26,454767.85,5,2,2,522,Potential Loyalists
+527,Sample Customer 0527,2024-07-25,2026-05-19,43,26,454807.94,1,2,2,122,Lost Customers
+756,Sample Customer 0756,2024-08-12,2026-06-19,12,26,455279.83,4,2,2,422,Potential Loyalists
+349,Sample Customer 0349,2024-09-02,2026-06-17,14,24,455492.03,3,1,2,312,Regular Customers
+465,Sample Customer 0465,2024-07-08,2026-05-20,42,27,455870.47,1,2,2,122,Lost Customers
+246,Sample Customer 0246,2024-07-01,2026-05-08,54,28,455935.2,1,2,2,122,Lost Customers
+758,Sample Customer 0758,2024-07-08,2026-06-01,30,26,456508.76,2,2,2,222,Regular Customers
+773,Sample Customer 0773,2024-07-23,2026-06-26,5,31,456736.99,5,3,2,532,Potential Loyalists
+497,Sample Customer 0497,2024-07-20,2026-06-29,2,30,458365.51,5,3,2,532,Potential Loyalists
+184,Sample Customer 0184,2024-07-18,2026-06-06,25,27,459047.84,2,2,2,222,Regular Customers
+478,Sample Customer 0478,2024-07-17,2026-05-25,37,29,459249.33,2,2,2,222,Regular Customers
+505,Sample Customer 0505,2024-07-19,2026-05-14,48,30,460804.67,1,3,2,132,At Risk
+88,Sample Customer 0088,2024-07-06,2026-04-15,77,24,461425.79,1,1,2,112,Lost Customers
+468,Sample Customer 0468,2024-09-16,2026-06-29,2,27,461489.45,5,2,2,522,Potential Loyalists
+551,Sample Customer 0551,2024-07-13,2026-06-11,20,29,461994.13,3,2,2,322,Regular Customers
+503,Sample Customer 0503,2024-08-02,2026-06-20,11,30,462118.83,4,3,2,432,Potential Loyalists
+698,Sample Customer 0698,2024-07-04,2026-04-24,68,30,462466.03,1,3,2,132,At Risk
+322,Sample Customer 0322,2024-07-23,2026-06-09,22,26,462562.06,3,2,2,322,Regular Customers
+342,Sample Customer 0342,2024-07-11,2026-06-19,12,35,462768.84,4,4,2,442,Loyal Customers
+158,Sample Customer 0158,2024-07-23,2026-06-19,12,24,462777.52,4,1,2,412,Recent Customers
+11,Sample Customer 0011,2024-07-11,2026-06-20,11,28,463452.22,4,2,2,422,Potential Loyalists
+479,Sample Customer 0479,2024-08-02,2026-06-19,12,31,463682.05,4,3,2,432,Potential Loyalists
+726,Sample Customer 0726,2024-07-15,2026-06-20,11,30,463966.18,4,3,2,432,Potential Loyalists
+29,Sample Customer 0029,2024-08-02,2026-06-01,30,29,464446.49,2,2,2,222,Regular Customers
+7,Sample Customer 0007,2024-07-12,2026-04-22,70,28,464639.81,1,2,2,122,Lost Customers
+186,Sample Customer 0186,2024-07-15,2026-06-26,5,26,464921.27,5,1,2,512,Recent Customers
+364,Sample Customer 0364,2024-07-12,2026-06-05,26,28,465566.99,2,2,2,222,Regular Customers
+258,Sample Customer 0258,2024-07-03,2026-06-13,18,31,466118.68,3,3,2,332,Regular Customers
+199,Sample Customer 0199,2024-07-11,2026-06-17,14,30,466163.02,3,3,2,332,Regular Customers
+74,Sample Customer 0074,2024-07-26,2026-06-11,20,31,466179.13,3,3,2,332,Regular Customers
+351,Sample Customer 0351,2024-08-23,2026-06-24,7,27,466274.36,4,2,2,422,Potential Loyalists
+446,Sample Customer 0446,2024-07-18,2026-05-26,36,27,466675.48,2,2,2,222,Regular Customers
+234,Sample Customer 0234,2024-07-18,2026-06-01,30,28,467086.69,2,2,2,222,Regular Customers
+644,Sample Customer 0644,2024-07-24,2026-06-24,7,29,467584.11,4,3,2,432,Potential Loyalists
+762,Sample Customer 0762,2024-09-09,2026-06-26,5,23,468211.5,5,1,2,512,Recent Customers
+499,Sample Customer 0499,2024-07-12,2026-03-18,105,30,468590.71,1,3,2,132,At Risk
+743,Sample Customer 0743,2024-07-01,2026-06-22,9,30,468617.23,4,3,2,432,Potential Loyalists
+336,Sample Customer 0336,2024-07-02,2026-06-20,11,35,468969.57,4,4,2,442,Loyal Customers
+84,Sample Customer 0084,2024-07-30,2026-06-17,14,27,469954.61,3,2,2,322,Regular Customers
+335,Sample Customer 0335,2024-09-24,2026-06-19,12,28,470672.72,4,2,2,422,Potential Loyalists
+759,Sample Customer 0759,2024-07-17,2026-06-20,11,29,471317.73,4,3,2,432,Potential Loyalists
+178,Sample Customer 0178,2024-07-29,2026-06-19,12,26,471938.38,4,1,2,412,Recent Customers
+543,Sample Customer 0543,2024-07-13,2026-06-20,11,29,471981.52,4,2,2,422,Potential Loyalists
+695,Sample Customer 0695,2024-07-05,2026-04-27,65,26,472267.71,1,2,2,122,Lost Customers
+782,Sample Customer 0782,2024-08-15,2026-06-18,13,30,472315.5,4,3,2,432,Potential Loyalists
+218,Sample Customer 0218,2024-07-29,2026-06-17,14,29,472365.31,3,2,2,322,Regular Customers
+796,Sample Customer 0796,2024-07-20,2026-06-18,13,29,472965.4,4,3,2,432,Potential Loyalists
+225,Sample Customer 0225,2024-07-02,2026-05-25,37,31,473133.67,2,3,2,232,At Risk
+65,Sample Customer 0065,2024-07-18,2026-06-27,4,26,473450.08,5,1,2,512,Recent Customers
+73,Sample Customer 0073,2024-09-06,2026-03-20,103,29,473959.26,1,2,2,122,Lost Customers
+298,Sample Customer 0298,2024-09-18,2026-06-11,20,33,473992.36,3,4,2,342,Loyal Customers
+66,Sample Customer 0066,2024-08-15,2026-03-31,92,30,475070.33,1,3,2,132,At Risk
+266,Sample Customer 0266,2024-07-08,2026-05-20,42,28,475116.69,1,2,2,122,Lost Customers
+154,Sample Customer 0154,2024-08-02,2026-06-17,14,25,475291.71,3,1,2,312,Regular Customers
+459,Sample Customer 0459,2024-07-19,2026-05-29,33,27,475896.04,2,2,2,222,Regular Customers
+139,Sample Customer 0139,2024-08-09,2026-06-15,16,33,476134.42,3,4,2,342,Loyal Customers
+313,Sample Customer 0313,2024-08-14,2026-06-29,2,28,476624.55,5,2,2,522,Potential Loyalists
+709,Sample Customer 0709,2024-07-25,2026-06-23,8,24,476697.89,4,1,2,412,Recent Customers
+5,Sample Customer 0005,2024-08-07,2026-06-10,21,27,476788.07,3,2,2,322,Regular Customers
+727,Sample Customer 0727,2024-07-15,2026-06-26,5,24,477123.04,5,1,2,512,Recent Customers
+177,Sample Customer 0177,2024-07-15,2026-06-16,15,26,477238.74,3,1,2,312,Regular Customers
+190,Sample Customer 0190,2024-08-21,2026-06-22,9,31,478207.03,4,3,2,432,Potential Loyalists
+327,Sample Customer 0327,2024-07-11,2026-06-15,16,27,480379.77,3,2,2,322,Regular Customers
+196,Sample Customer 0196,2024-08-22,2026-05-06,56,27,480671.11,1,2,2,122,Lost Customers
+291,Sample Customer 0291,2024-07-08,2026-06-26,5,29,480914.84,5,2,2,522,Potential Loyalists
+747,Sample Customer 0747,2024-07-01,2026-06-15,16,28,480949.87,3,2,2,322,Regular Customers
+23,Sample Customer 0023,2024-07-16,2026-06-25,6,34,481567.96,4,4,2,442,Loyal Customers
+595,Sample Customer 0595,2024-07-30,2026-06-20,11,29,481694.46,4,3,2,432,Potential Loyalists
+278,Sample Customer 0278,2024-07-29,2026-06-29,2,30,481978.4,5,3,2,532,Potential Loyalists
+213,Sample Customer 0213,2024-07-13,2026-06-12,19,30,482544.79,3,3,2,332,Regular Customers
+151,Sample Customer 0151,2024-07-06,2026-06-24,7,29,483472.1,4,2,2,422,Potential Loyalists
+536,Sample Customer 0536,2024-07-03,2026-04-29,63,28,483859.96,1,2,2,122,Lost Customers
+537,Sample Customer 0537,2024-09-28,2026-06-17,14,28,484093.48,3,2,2,322,Regular Customers
+612,Sample Customer 0612,2024-07-03,2026-06-22,9,31,484244.01,4,3,2,432,Potential Loyalists
+330,Sample Customer 0330,2024-07-03,2026-06-05,26,28,484680.99,2,2,2,222,Regular Customers
+164,Sample Customer 0164,2024-07-08,2026-06-25,6,28,484831.72,4,2,2,422,Potential Loyalists
+93,Sample Customer 0093,2024-07-02,2026-05-19,43,24,484927.93,1,1,2,112,Lost Customers
+375,Sample Customer 0375,2024-08-03,2026-03-04,119,24,484937.28,1,1,2,112,Lost Customers
+259,Sample Customer 0259,2024-07-10,2026-06-27,4,28,485269.47,5,2,2,522,Potential Loyalists
+687,Sample Customer 0687,2024-08-19,2026-06-01,30,27,486733.81,2,2,2,222,Regular Customers
+201,Sample Customer 0201,2024-07-17,2026-06-03,28,29,487957.55,2,2,2,222,Regular Customers
+27,Sample Customer 0027,2024-07-02,2026-06-13,18,29,488420.46,3,2,2,322,Regular Customers
+433,Sample Customer 0433,2024-08-07,2026-05-05,57,29,489145.7,1,2,2,122,Lost Customers
+562,Sample Customer 0562,2024-07-18,2026-06-23,8,29,490172.94,4,2,2,422,Potential Loyalists
+485,Sample Customer 0485,2024-07-16,2026-06-30,1,30,490576.69,5,3,2,532,Potential Loyalists
+207,Sample Customer 0207,2024-07-29,2026-06-18,13,28,490583.7,4,2,2,422,Potential Loyalists
+425,Sample Customer 0425,2024-07-29,2026-05-30,32,30,492414.06,2,3,2,232,At Risk
+319,Sample Customer 0319,2024-07-20,2026-06-29,2,30,492847.68,5,3,2,532,Potential Loyalists
+194,Sample Customer 0194,2024-08-12,2026-05-25,37,25,492939.74,2,1,2,212,Regular Customers
+357,Sample Customer 0357,2024-07-01,2026-06-24,7,32,493457.42,4,3,2,432,Potential Loyalists
+249,Sample Customer 0249,2024-07-04,2026-06-17,14,28,493595.51,3,2,2,322,Regular Customers
+208,Sample Customer 0208,2024-08-14,2026-06-05,26,30,493765.15,2,3,2,232,At Risk
+480,Sample Customer 0480,2024-07-04,2026-06-23,8,29,493965.28,4,2,3,423,Potential Loyalists
+509,Sample Customer 0509,2024-07-19,2026-05-13,49,29,494051.31,1,2,3,123,Lost Customers
+172,Sample Customer 0172,2024-07-09,2026-05-16,46,26,494134.4,1,1,3,113,Lost Customers
+462,Sample Customer 0462,2024-07-23,2026-06-08,23,25,494153.55,2,1,3,213,Regular Customers
+107,Sample Customer 0107,2024-07-26,2026-06-09,22,27,494355.19,3,2,3,323,Regular Customers
+142,Sample Customer 0142,2024-07-03,2026-06-02,29,27,494425.72,2,2,3,223,Regular Customers
+338,Sample Customer 0338,2024-08-12,2026-05-30,32,31,494912.03,2,3,3,233,At Risk
+696,Sample Customer 0696,2024-07-06,2026-06-16,15,28,495901.74,3,2,3,323,Regular Customers
+295,Sample Customer 0295,2024-07-13,2026-06-15,16,28,496070.47,3,2,3,323,Regular Customers
+67,Sample Customer 0067,2024-07-17,2026-05-19,43,29,496093.3,1,2,3,123,Lost Customers
+764,Sample Customer 0764,2024-08-09,2026-05-15,47,31,496336.92,1,3,3,133,At Risk
+603,Sample Customer 0603,2024-07-31,2026-06-04,27,26,497374.36,2,2,3,223,Regular Customers
+719,Sample Customer 0719,2024-07-03,2026-06-04,27,24,497806.83,2,1,3,213,Regular Customers
+494,Sample Customer 0494,2024-07-24,2026-06-08,23,32,497827.72,3,3,3,333,Regular Customers
+305,Sample Customer 0305,2024-07-12,2026-04-21,71,27,498602.09,1,2,3,123,Lost Customers
+735,Sample Customer 0735,2024-07-22,2026-04-25,67,33,498792.67,1,4,3,143,Loyal Customers
+220,Sample Customer 0220,2024-07-12,2026-04-20,72,28,499874.67,1,2,3,123,Lost Customers
+745,Sample Customer 0745,2024-09-24,2026-05-05,57,33,500230.0,1,4,3,143,Loyal Customers
+677,Sample Customer 0677,2024-07-20,2026-06-22,9,31,500726.23,4,3,3,433,Potential Loyalists
+794,Sample Customer 0794,2024-07-30,2026-06-12,19,31,500756.17,3,3,3,333,Regular Customers
+183,Sample Customer 0183,2024-07-24,2026-06-12,19,30,500853.99,3,3,3,333,Regular Customers
+110,Sample Customer 0110,2024-07-06,2026-06-27,4,32,500889.82,5,3,3,533,Potential Loyalists
+229,Sample Customer 0229,2024-07-01,2026-05-13,49,32,501157.53,1,3,3,133,At Risk
+750,Sample Customer 0750,2024-08-23,2026-06-30,1,25,501162.33,5,1,3,513,Recent Customers
+697,Sample Customer 0697,2024-07-24,2026-06-06,25,30,501409.05,2,3,3,233,At Risk
+102,Sample Customer 0102,2024-07-06,2026-06-18,13,29,501502.79,4,2,3,423,Potential Loyalists
+126,Sample Customer 0126,2024-09-25,2026-06-30,1,29,501992.29,5,2,3,523,Potential Loyalists
+751,Sample Customer 0751,2024-07-24,2026-06-04,27,28,502455.13,2,2,3,223,Regular Customers
+70,Sample Customer 0070,2024-07-06,2026-06-17,14,29,503117.81,3,2,3,323,Regular Customers
+732,Sample Customer 0732,2024-07-03,2026-06-13,18,29,503508.74,3,3,3,333,Regular Customers
+348,Sample Customer 0348,2024-08-08,2026-06-17,14,30,503546.39,3,3,3,333,Regular Customers
+270,Sample Customer 0270,2024-07-04,2026-06-15,16,31,503692.56,3,3,3,333,Regular Customers
+591,Sample Customer 0591,2024-08-02,2026-06-12,19,33,503705.83,3,4,3,343,Loyal Customers
+724,Sample Customer 0724,2024-07-22,2026-06-27,4,33,503788.8,5,4,3,543,Loyal Customers
+391,Sample Customer 0391,2024-07-03,2026-06-12,19,32,504350.82,3,3,3,333,Regular Customers
+774,Sample Customer 0774,2024-07-24,2026-06-15,16,28,504757.41,3,2,3,323,Regular Customers
+197,Sample Customer 0197,2024-09-05,2026-06-24,7,28,504853.18,4,2,3,423,Potential Loyalists
+123,Sample Customer 0123,2024-07-12,2026-04-06,86,28,505132.53,1,2,3,123,Lost Customers
+252,Sample Customer 0252,2024-07-08,2026-06-27,4,24,505477.92,5,1,3,513,Recent Customers
+339,Sample Customer 0339,2024-07-01,2026-04-23,69,26,505618.2,1,2,3,123,Lost Customers
+411,Sample Customer 0411,2024-07-10,2026-06-18,13,32,506050.71,4,3,3,433,Potential Loyalists
+25,Sample Customer 0025,2024-07-17,2026-06-29,2,31,506095.25,5,3,3,533,Potential Loyalists
+427,Sample Customer 0427,2024-10-21,2026-05-09,53,27,506871.14,1,2,3,123,Lost Customers
+367,Sample Customer 0367,2024-10-21,2026-06-12,19,30,506975.31,3,3,3,333,Regular Customers
+788,Sample Customer 0788,2024-08-10,2026-05-09,53,32,507023.08,1,4,3,143,Loyal Customers
+736,Sample Customer 0736,2024-07-15,2026-06-26,5,29,510138.25,5,3,3,533,Potential Loyalists
+392,Sample Customer 0392,2024-07-02,2026-06-18,13,30,510479.25,4,3,3,433,Potential Loyalists
+755,Sample Customer 0755,2024-07-20,2026-06-25,6,33,510597.88,5,4,3,543,Loyal Customers
+733,Sample Customer 0733,2024-07-08,2026-06-27,4,32,510937.98,5,4,3,543,Loyal Customers
+124,Sample Customer 0124,2024-07-02,2026-05-29,33,29,511695.11,2,2,3,223,Regular Customers
+334,Sample Customer 0334,2024-07-27,2026-06-02,29,29,512042.72,2,2,3,223,Regular Customers
+653,Sample Customer 0653,2024-08-24,2026-06-12,19,38,512426.19,3,5,3,353,Loyal Customers
+650,Sample Customer 0650,2024-08-05,2026-06-18,13,35,512675.69,4,4,3,443,Loyal Customers
+739,Sample Customer 0739,2024-07-22,2026-06-16,15,31,513066.3,3,3,3,333,Regular Customers
+68,Sample Customer 0068,2024-07-09,2026-03-30,93,31,513603.62,1,3,3,133,At Risk
+127,Sample Customer 0127,2024-07-06,2026-06-10,21,31,514010.54,3,3,3,333,Regular Customers
+113,Sample Customer 0113,2024-07-17,2026-05-29,33,30,514331.05,2,3,3,233,At Risk
+167,Sample Customer 0167,2024-09-02,2026-06-30,1,31,514358.07,5,3,3,533,Potential Loyalists
+430,Sample Customer 0430,2024-07-01,2026-06-26,5,32,514692.14,5,3,3,533,Potential Loyalists
+760,Sample Customer 0760,2024-07-25,2026-06-10,21,29,514716.87,3,3,3,333,Regular Customers
+646,Sample Customer 0646,2024-07-05,2026-06-15,16,32,514752.99,3,4,3,343,Loyal Customers
+616,Sample Customer 0616,2024-07-27,2026-06-15,16,33,514879.61,3,4,3,343,Loyal Customers
+316,Sample Customer 0316,2024-07-02,2026-05-20,42,30,514917.56,1,3,3,133,At Risk
+742,Sample Customer 0742,2024-07-18,2026-06-16,15,29,515439.83,3,3,3,333,Regular Customers
+217,Sample Customer 0217,2024-07-18,2026-05-01,61,27,515473.53,1,2,3,123,Lost Customers
+561,Sample Customer 0561,2024-08-20,2026-06-18,13,29,516086.68,4,2,3,423,Potential Loyalists
+754,Sample Customer 0754,2024-07-19,2026-06-27,4,29,516147.76,5,3,3,533,Potential Loyalists
+307,Sample Customer 0307,2024-07-02,2026-05-12,50,25,516491.51,1,1,3,113,Lost Customers
+371,Sample Customer 0371,2024-07-08,2026-05-22,40,32,516783.23,1,3,3,133,At Risk
+238,Sample Customer 0238,2024-07-19,2026-05-07,55,30,516936.64,1,3,3,133,At Risk
+390,Sample Customer 0390,2024-07-01,2026-06-27,4,30,517071.66,5,3,3,533,Potential Loyalists
+387,Sample Customer 0387,2024-07-01,2026-06-11,20,32,517157.84,3,3,3,333,Regular Customers
+312,Sample Customer 0312,2024-07-11,2026-05-16,46,29,519178.65,1,2,3,123,Lost Customers
+101,Sample Customer 0101,2024-07-11,2026-06-13,18,35,519462.35,3,4,3,343,Loyal Customers
+289,Sample Customer 0289,2024-08-30,2026-06-15,16,31,519898.46,3,3,3,333,Regular Customers
+786,Sample Customer 0786,2024-07-06,2026-05-19,43,29,520702.5,1,3,3,133,At Risk
+8,Sample Customer 0008,2024-07-12,2026-05-02,60,30,520901.46,1,3,3,133,At Risk
+326,Sample Customer 0326,2024-07-30,2026-06-30,1,28,521573.19,5,2,3,523,Potential Loyalists
+432,Sample Customer 0432,2024-07-08,2026-06-13,18,31,521767.23,3,3,3,333,Regular Customers
+523,Sample Customer 0523,2024-09-19,2026-05-16,46,32,522143.94,1,3,3,133,At Risk
+153,Sample Customer 0153,2024-07-02,2026-04-20,72,30,522786.65,1,3,3,133,At Risk
+72,Sample Customer 0072,2024-07-09,2026-06-09,22,34,523286.24,3,4,3,343,Loyal Customers
+6,Sample Customer 0006,2024-07-20,2026-06-11,20,31,524154.53,3,3,3,333,Regular Customers
+667,Sample Customer 0667,2024-08-16,2026-06-06,25,34,524497.2,2,4,3,243,Loyal Customers
+141,Sample Customer 0141,2024-07-09,2026-06-04,27,28,524537.28,2,2,3,223,Regular Customers
+473,Sample Customer 0473,2024-07-16,2026-06-25,6,33,524710.75,5,4,3,543,Loyal Customers
+671,Sample Customer 0671,2024-07-10,2026-06-02,29,31,525112.6,2,3,3,233,At Risk
+301,Sample Customer 0301,2024-07-06,2026-05-23,39,33,525274.87,2,4,3,243,Loyal Customers
+617,Sample Customer 0617,2024-07-10,2026-05-13,49,31,525790.86,1,3,3,133,At Risk
+447,Sample Customer 0447,2024-07-17,2026-06-29,2,28,526733.11,5,2,3,523,Potential Loyalists
+718,Sample Customer 0718,2024-07-01,2026-06-30,1,36,526734.98,5,5,3,553,Loyal Customers
+534,Sample Customer 0534,2024-07-01,2026-06-08,23,30,526850.2,3,3,3,333,Regular Customers
+120,Sample Customer 0120,2024-07-20,2026-06-27,4,33,527264.78,5,4,3,543,Loyal Customers
+704,Sample Customer 0704,2024-07-13,2026-06-02,29,31,527372.19,2,3,3,233,At Risk
+626,Sample Customer 0626,2024-08-05,2026-06-26,5,34,527387.39,5,4,3,543,Loyal Customers
+368,Sample Customer 0368,2024-07-02,2026-06-27,4,26,528349.45,5,2,3,523,Potential Loyalists
+419,Sample Customer 0419,2024-07-10,2026-05-13,49,29,528522.55,1,2,3,123,Lost Customers
+720,Sample Customer 0720,2024-07-31,2026-06-23,8,40,528526.86,4,5,3,453,Loyal Customers
+607,Sample Customer 0607,2024-07-09,2026-03-20,103,34,528852.65,1,4,3,143,Loyal Customers
+682,Sample Customer 0682,2024-09-18,2026-05-14,48,28,528902.51,1,2,3,123,Lost Customers
+568,Sample Customer 0568,2024-07-04,2026-06-18,13,32,529378.44,4,4,3,443,Loyal Customers
+242,Sample Customer 0242,2024-07-23,2026-05-09,53,31,529438.13,1,3,3,133,At Risk
+320,Sample Customer 0320,2024-07-08,2026-06-27,4,37,529764.32,5,5,3,553,Loyal Customers
+642,Sample Customer 0642,2024-07-09,2026-06-10,21,34,530015.84,3,4,3,343,Loyal Customers
+639,Sample Customer 0639,2024-07-06,2026-06-17,14,33,530285.79,3,4,3,343,Loyal Customers
+21,Sample Customer 0021,2024-08-05,2026-06-23,8,29,530307.75,4,2,3,423,Potential Loyalists
+1,Sample Customer 0001,2024-09-09,2026-06-20,11,31,530410.18,4,3,3,433,Potential Loyalists
+574,Sample Customer 0574,2024-09-09,2026-06-12,19,35,530939.5,3,4,3,343,Loyal Customers
+565,Sample Customer 0565,2024-07-27,2026-06-29,2,34,531203.26,5,4,3,543,Loyal Customers
+212,Sample Customer 0212,2024-08-24,2026-06-24,7,27,531535.43,4,2,3,423,Potential Loyalists
+415,Sample Customer 0415,2024-07-02,2026-06-03,28,36,532401.47,2,5,3,253,Loyal Customers
+615,Sample Customer 0615,2024-07-06,2026-06-26,5,28,532912.77,5,2,3,523,Potential Loyalists
+792,Sample Customer 0792,2024-07-31,2026-06-13,18,25,533155.07,3,1,3,313,Regular Customers
+263,Sample Customer 0263,2024-07-18,2026-06-29,2,31,533193.1,5,3,3,533,Potential Loyalists
+363,Sample Customer 0363,2024-07-29,2026-06-22,9,32,533252.87,4,3,3,433,Potential Loyalists
+248,Sample Customer 0248,2024-08-01,2026-06-13,18,29,533787.9,3,2,3,323,Regular Customers
+769,Sample Customer 0769,2024-07-05,2026-06-29,2,30,533849.17,5,3,3,533,Potential Loyalists
+679,Sample Customer 0679,2024-07-02,2026-06-17,14,30,534518.59,3,3,3,333,Regular Customers
+614,Sample Customer 0614,2024-07-13,2026-05-23,39,29,535340.65,2,3,3,233,At Risk
+96,Sample Customer 0096,2024-07-15,2026-06-05,26,28,535581.02,2,2,3,223,Regular Customers
+245,Sample Customer 0245,2024-08-12,2026-06-26,5,31,536333.95,5,3,3,533,Potential Loyalists
+233,Sample Customer 0233,2024-08-23,2026-04-10,82,30,536540.97,1,3,3,133,At Risk
+550,Sample Customer 0550,2024-07-16,2026-05-16,46,34,536945.06,1,4,3,143,Loyal Customers
+156,Sample Customer 0156,2024-07-09,2026-05-01,61,31,537184.79,1,3,3,133,At Risk
+423,Sample Customer 0423,2024-07-15,2026-05-09,53,33,537781.69,1,4,3,143,Loyal Customers
+634,Sample Customer 0634,2024-07-04,2026-03-23,100,30,538502.08,1,3,3,133,At Risk
+362,Sample Customer 0362,2024-07-20,2026-06-10,21,33,538945.35,3,4,3,343,Loyal Customers
+203,Sample Customer 0203,2024-07-27,2026-06-22,9,29,539286.18,4,2,3,423,Potential Loyalists
+508,Sample Customer 0508,2024-08-02,2026-06-24,7,31,539365.79,4,3,3,433,Potential Loyalists
+401,Sample Customer 0401,2024-09-10,2026-06-15,16,29,539517.04,3,2,3,323,Regular Customers
+628,Sample Customer 0628,2024-07-11,2026-06-03,28,37,539572.53,2,5,3,253,Loyal Customers
+50,Sample Customer 0050,2024-07-09,2026-06-19,12,30,539603.18,4,3,3,433,Potential Loyalists
+673,Sample Customer 0673,2024-07-19,2026-04-25,67,31,539798.7,1,3,3,133,At Risk
+770,Sample Customer 0770,2024-07-13,2026-06-12,19,29,540441.39,3,3,3,333,Regular Customers
+297,Sample Customer 0297,2024-07-01,2026-04-22,70,31,540849.02,1,3,3,133,At Risk
+656,Sample Customer 0656,2024-09-21,2026-06-30,1,36,540994.94,5,5,3,553,Loyal Customers
+512,Sample Customer 0512,2024-07-26,2026-06-10,21,30,541360.54,3,3,3,333,Regular Customers
+254,Sample Customer 0254,2024-08-17,2026-06-30,1,30,542334.99,5,3,3,533,Potential Loyalists
+115,Sample Customer 0115,2024-07-10,2026-05-27,35,30,542512.73,2,3,3,233,At Risk
+516,Sample Customer 0516,2024-07-22,2026-06-29,2,35,542908.87,5,4,3,543,Loyal Customers
+651,Sample Customer 0651,2024-07-12,2026-06-20,11,36,542913.73,4,5,3,453,Loyal Customers
+13,Sample Customer 0013,2024-08-07,2026-06-02,29,32,543595.24,2,3,3,233,At Risk
+596,Sample Customer 0596,2024-07-08,2026-06-30,1,29,543979.43,5,3,3,533,Potential Loyalists
+496,Sample Customer 0496,2024-07-12,2026-05-19,43,34,543995.85,1,4,3,143,Loyal Customers
+613,Sample Customer 0613,2024-07-01,2026-05-21,41,29,544422.95,1,3,3,133,At Risk
+277,Sample Customer 0277,2024-09-12,2026-05-28,34,31,544663.95,2,3,3,233,At Risk
+170,Sample Customer 0170,2024-07-27,2026-06-26,5,31,544810.96,5,3,3,533,Potential Loyalists
+91,Sample Customer 0091,2024-07-22,2026-05-27,35,35,545538.17,2,4,3,243,Loyal Customers
+455,Sample Customer 0455,2024-07-06,2026-06-27,4,33,545712.91,5,4,3,543,Loyal Customers
+450,Sample Customer 0450,2024-08-20,2026-06-20,11,33,545780.16,4,4,3,443,Loyal Customers
+360,Sample Customer 0360,2024-07-06,2026-06-01,30,33,546235.53,2,4,3,243,Loyal Customers
+240,Sample Customer 0240,2024-09-11,2026-04-14,78,29,546775.36,1,2,3,123,Lost Customers
+566,Sample Customer 0566,2024-08-09,2026-06-26,5,31,546960.09,5,3,3,533,Potential Loyalists
+693,Sample Customer 0693,2024-08-08,2026-02-14,137,26,547053.24,1,2,3,123,Lost Customers
+386,Sample Customer 0386,2024-07-01,2026-06-05,26,29,547085.4,2,2,3,223,Regular Customers
+710,Sample Customer 0710,2024-08-10,2026-06-13,18,34,547593.31,3,4,3,343,Loyal Customers
+288,Sample Customer 0288,2024-07-10,2026-06-16,15,30,547729.16,3,3,3,333,Regular Customers
+400,Sample Customer 0400,2024-07-10,2026-06-22,9,29,548208.05,4,2,3,423,Potential Loyalists
+4,Sample Customer 0004,2024-07-13,2026-06-27,4,31,548416.34,5,3,3,533,Potential Loyalists
+397,Sample Customer 0397,2024-07-04,2026-06-22,9,37,548652.19,4,5,3,453,Loyal Customers
+772,Sample Customer 0772,2024-07-22,2026-06-27,4,37,548781.04,5,5,4,554,Champions
+116,Sample Customer 0116,2024-07-05,2026-06-02,29,30,548803.67,2,3,4,234,Big Spenders
+631,Sample Customer 0631,2024-07-03,2026-06-20,11,36,548810.05,4,5,4,454,Champions
+482,Sample Customer 0482,2024-07-04,2026-06-15,16,33,549846.79,3,4,4,344,Loyal Customers
+563,Sample Customer 0563,2024-07-16,2026-06-16,15,26,550160.94,3,2,4,324,Big Spenders
+223,Sample Customer 0223,2024-07-01,2026-04-14,78,34,550352.47,1,4,4,144,Loyal Customers
+78,Sample Customer 0078,2024-07-25,2026-05-05,57,35,550458.82,1,4,4,144,Loyal Customers
+620,Sample Customer 0620,2024-07-05,2026-06-18,13,38,550538.92,4,5,4,454,Champions
+62,Sample Customer 0062,2024-08-10,2026-06-20,11,32,550692.58,4,3,4,434,Big Spenders
+722,Sample Customer 0722,2024-07-02,2026-05-19,43,30,550716.8,1,3,4,134,Big Spenders
+577,Sample Customer 0577,2024-07-20,2026-06-24,7,35,550739.07,4,4,4,444,Champions
+610,Sample Customer 0610,2024-07-08,2026-04-17,75,28,550865.72,1,2,4,124,Big Spenders
+623,Sample Customer 0623,2024-08-21,2026-06-23,8,34,551120.8,4,4,4,444,Champions
+701,Sample Customer 0701,2024-08-14,2026-06-29,2,33,551263.63,5,4,4,544,Champions
+418,Sample Customer 0418,2024-07-06,2026-06-22,9,30,551851.19,4,3,4,434,Big Spenders
+369,Sample Customer 0369,2024-07-01,2026-06-24,7,32,551998.12,4,3,4,434,Big Spenders
+24,Sample Customer 0024,2024-08-01,2026-06-03,28,35,553028.65,2,4,4,244,Loyal Customers
+452,Sample Customer 0452,2024-07-22,2026-06-29,2,32,553059.37,5,3,4,534,Big Spenders
+106,Sample Customer 0106,2024-07-15,2026-06-30,1,30,553097.02,5,3,4,534,Big Spenders
+507,Sample Customer 0507,2024-07-11,2026-06-29,2,35,553426.04,5,4,4,544,Champions
+103,Sample Customer 0103,2024-07-18,2026-06-12,19,37,553691.76,3,5,4,354,Loyal Customers
+318,Sample Customer 0318,2024-08-13,2026-06-10,21,37,553875.69,3,5,4,354,Loyal Customers
+292,Sample Customer 0292,2024-07-12,2026-06-24,7,33,554111.56,4,4,4,444,Champions
+443,Sample Customer 0443,2024-07-15,2026-06-30,1,34,554554.05,5,4,4,544,Champions
+711,Sample Customer 0711,2024-07-26,2026-06-17,14,36,555099.59,3,5,4,354,Loyal Customers
+606,Sample Customer 0606,2024-07-10,2026-05-22,40,31,555131.48,1,3,4,134,Big Spenders
+143,Sample Customer 0143,2024-07-16,2026-06-24,7,34,555412.24,4,4,4,444,Champions
+649,Sample Customer 0649,2024-07-16,2026-06-27,4,37,555594.47,5,5,4,554,Champions
+382,Sample Customer 0382,2024-07-02,2026-04-03,89,31,555904.71,1,3,4,134,Big Spenders
+738,Sample Customer 0738,2024-07-10,2026-03-11,112,30,556096.39,1,3,4,134,Big Spenders
+36,Sample Customer 0036,2024-07-18,2026-06-04,27,27,556535.0,2,2,4,224,Big Spenders
+195,Sample Customer 0195,2024-07-01,2026-06-26,5,35,556933.97,5,4,4,544,Champions
+202,Sample Customer 0202,2024-09-04,2026-06-29,2,35,556952.86,5,4,4,544,Champions
+353,Sample Customer 0353,2024-07-01,2026-05-18,44,35,558384.47,1,4,4,144,Loyal Customers
+253,Sample Customer 0253,2024-07-30,2026-06-29,2,35,558455.76,5,4,4,544,Champions
+188,Sample Customer 0188,2024-07-25,2026-06-25,6,34,558781.89,4,4,4,444,Champions
+544,Sample Customer 0544,2024-07-05,2026-06-15,16,36,558794.5,3,5,4,354,Loyal Customers
+83,Sample Customer 0083,2024-07-22,2026-02-21,130,25,558923.67,1,1,4,114,Big Spenders
+723,Sample Customer 0723,2024-07-05,2026-05-02,60,34,559591.29,1,4,4,144,Loyal Customers
+273,Sample Customer 0273,2024-07-20,2026-05-16,46,37,559709.03,1,5,4,154,Loyal Customers
+489,Sample Customer 0489,2024-07-23,2026-06-03,28,32,560486.93,2,3,4,234,Big Spenders
+131,Sample Customer 0131,2024-09-05,2026-05-21,41,34,560495.87,1,4,4,144,Loyal Customers
+325,Sample Customer 0325,2024-09-02,2026-06-22,9,37,560820.74,4,5,4,454,Champions
+521,Sample Customer 0521,2024-07-12,2026-06-29,2,34,560838.67,5,4,4,544,Champions
+524,Sample Customer 0524,2024-08-05,2026-06-25,6,31,560912.88,5,3,4,534,Big Spenders
+374,Sample Customer 0374,2024-11-06,2026-06-10,21,32,561737.26,3,3,4,334,Big Spenders
+355,Sample Customer 0355,2024-08-14,2026-06-20,11,33,562051.2,4,4,4,444,Champions
+688,Sample Customer 0688,2024-07-26,2026-06-16,15,35,562232.04,3,4,4,344,Loyal Customers
+460,Sample Customer 0460,2024-07-09,2026-06-05,26,29,562640.3,2,2,4,224,Big Spenders
+795,Sample Customer 0795,2024-07-01,2026-06-24,7,36,563103.6,4,5,4,454,Champions
+134,Sample Customer 0134,2024-07-10,2026-05-08,54,33,563270.56,1,4,4,144,Loyal Customers
+624,Sample Customer 0624,2024-07-03,2026-06-05,26,32,563642.74,2,4,4,244,Loyal Customers
+583,Sample Customer 0583,2024-07-09,2026-04-02,90,33,563823.81,1,4,4,144,Loyal Customers
+33,Sample Customer 0033,2024-08-17,2026-06-20,11,34,564703.63,4,4,4,444,Champions
+685,Sample Customer 0685,2024-08-19,2026-05-19,43,30,565793.35,1,3,4,134,Big Spenders
+26,Sample Customer 0026,2024-07-20,2026-06-25,6,34,565950.14,4,4,4,444,Champions
+475,Sample Customer 0475,2024-07-01,2026-06-03,28,34,566192.46,2,4,4,244,Loyal Customers
+421,Sample Customer 0421,2024-07-31,2026-03-16,107,34,566320.69,1,4,4,144,Loyal Customers
+647,Sample Customer 0647,2024-08-08,2026-05-08,54,31,566509.67,1,3,4,134,Big Spenders
+783,Sample Customer 0783,2024-07-15,2026-06-29,2,35,567031.95,5,4,4,544,Champions
+741,Sample Customer 0741,2024-07-17,2026-06-29,2,29,567208.86,5,3,4,534,Big Spenders
+236,Sample Customer 0236,2024-07-01,2026-06-16,15,33,567935.36,3,4,4,344,Loyal Customers
+715,Sample Customer 0715,2024-08-19,2026-06-23,8,32,568215.72,4,4,4,444,Champions
+281,Sample Customer 0281,2024-08-08,2026-06-17,14,35,568731.87,3,4,4,344,Loyal Customers
+228,Sample Customer 0228,2024-07-02,2026-05-13,49,37,569594.83,1,5,4,154,Loyal Customers
+694,Sample Customer 0694,2024-07-25,2026-06-09,22,30,569722.89,3,3,4,334,Big Spenders
+684,Sample Customer 0684,2024-07-15,2026-06-25,6,37,570298.19,5,5,4,554,Champions
+558,Sample Customer 0558,2024-07-08,2026-06-05,26,31,570749.63,2,3,4,234,Big Spenders
+441,Sample Customer 0441,2024-07-23,2026-05-29,33,32,571239.6,2,3,4,234,Big Spenders
+793,Sample Customer 0793,2024-08-16,2026-06-30,1,36,571328.85,5,5,4,554,Champions
+676,Sample Customer 0676,2024-07-19,2026-06-30,1,34,572910.14,5,4,4,544,Champions
+340,Sample Customer 0340,2024-07-02,2026-06-03,28,32,573626.05,2,3,4,234,Big Spenders
+71,Sample Customer 0071,2024-07-01,2026-06-29,2,32,574002.85,5,3,4,534,Big Spenders
+299,Sample Customer 0299,2024-08-10,2026-06-22,9,30,574674.52,4,3,4,434,Big Spenders
+314,Sample Customer 0314,2024-07-10,2026-06-13,18,29,575433.8,3,2,4,324,Big Spenders
+92,Sample Customer 0092,2024-09-06,2026-06-13,18,32,575741.7,3,3,4,334,Big Spenders
+222,Sample Customer 0222,2024-07-11,2026-05-23,39,34,575869.52,2,4,4,244,Loyal Customers
+665,Sample Customer 0665,2024-07-08,2026-05-30,32,35,576737.15,2,4,4,244,Loyal Customers
+791,Sample Customer 0791,2024-07-22,2026-05-23,39,32,577287.27,2,4,4,244,Loyal Customers
+456,Sample Customer 0456,2024-07-18,2026-06-08,23,38,577853.83,2,5,4,254,Loyal Customers
+579,Sample Customer 0579,2024-08-14,2026-06-27,4,33,578190.96,5,4,4,544,Champions
+341,Sample Customer 0341,2024-07-01,2026-06-25,6,37,579023.17,4,5,4,454,Champions
+564,Sample Customer 0564,2024-07-11,2026-06-09,22,29,579067.36,3,2,4,324,Big Spenders
+39,Sample Customer 0039,2024-07-05,2026-06-12,19,36,579144.34,3,4,4,344,Loyal Customers
+81,Sample Customer 0081,2024-07-09,2026-06-19,12,35,579375.83,4,4,4,444,Champions
+469,Sample Customer 0469,2024-10-02,2026-05-25,37,34,579810.6,2,4,4,244,Loyal Customers
+483,Sample Customer 0483,2024-07-18,2026-06-23,8,32,580482.22,4,3,4,434,Big Spenders
+55,Sample Customer 0055,2024-07-03,2026-06-20,11,29,580507.53,4,2,4,424,Big Spenders
+717,Sample Customer 0717,2024-07-12,2026-06-30,1,33,580897.7,5,4,4,544,Champions
+214,Sample Customer 0214,2024-07-04,2026-04-22,70,38,580899.62,1,5,4,154,Loyal Customers
+575,Sample Customer 0575,2024-07-03,2026-06-20,11,34,581060.22,4,4,4,444,Champions
+457,Sample Customer 0457,2024-07-08,2026-04-24,68,34,582586.32,1,4,4,144,Loyal Customers
+592,Sample Customer 0592,2024-07-11,2026-05-29,33,34,584311.12,2,4,4,244,Loyal Customers
+105,Sample Customer 0105,2024-07-20,2026-05-12,50,35,584471.7,1,4,4,144,Loyal Customers
+622,Sample Customer 0622,2024-07-16,2026-06-16,15,32,584601.71,3,4,4,344,Loyal Customers
+472,Sample Customer 0472,2024-07-11,2026-06-15,16,37,585488.55,3,5,4,354,Loyal Customers
+136,Sample Customer 0136,2024-07-03,2026-05-21,41,34,586624.82,1,4,4,144,Loyal Customers
+582,Sample Customer 0582,2024-07-31,2026-06-18,13,38,587326.84,4,5,4,454,Champions
+435,Sample Customer 0435,2024-07-06,2026-05-29,33,38,588629.8,2,5,4,254,Loyal Customers
+658,Sample Customer 0658,2024-07-04,2026-06-03,28,36,589343.56,2,5,4,254,Loyal Customers
+586,Sample Customer 0586,2024-07-13,2026-05-26,36,34,589618.27,2,4,4,244,Loyal Customers
+548,Sample Customer 0548,2024-07-29,2026-05-22,40,31,589758.78,1,3,4,134,Big Spenders
+530,Sample Customer 0530,2024-07-08,2026-06-12,19,34,589895.43,3,4,4,344,Loyal Customers
+47,Sample Customer 0047,2024-07-13,2026-03-30,93,31,590743.2,1,3,4,134,Big Spenders
+514,Sample Customer 0514,2024-08-03,2026-04-16,76,35,590806.88,1,4,4,144,Loyal Customers
+515,Sample Customer 0515,2024-08-22,2026-06-03,28,35,591203.73,2,4,4,244,Loyal Customers
+458,Sample Customer 0458,2024-09-09,2026-05-26,36,35,592129.33,2,4,4,244,Loyal Customers
+757,Sample Customer 0757,2024-10-17,2026-06-08,23,31,592188.82,3,3,4,334,Big Spenders
+185,Sample Customer 0185,2024-07-01,2026-06-26,5,38,592191.06,5,5,4,554,Champions
+264,Sample Customer 0264,2024-07-26,2026-06-09,22,33,592571.31,3,4,4,344,Loyal Customers
+721,Sample Customer 0721,2024-07-01,2026-06-02,29,35,593107.3,2,4,4,244,Loyal Customers
+560,Sample Customer 0560,2024-07-03,2026-06-25,6,35,593233.68,5,4,4,544,Champions
+436,Sample Customer 0436,2024-08-14,2026-05-01,61,29,593722.12,1,2,4,124,Big Spenders
+2,Sample Customer 0002,2024-07-22,2026-06-03,28,33,594372.66,2,4,4,244,Loyal Customers
+210,Sample Customer 0210,2024-09-19,2026-05-27,35,29,594658.16,2,2,4,224,Big Spenders
+215,Sample Customer 0215,2024-07-15,2026-06-20,11,37,594750.11,4,5,4,454,Champions
+329,Sample Customer 0329,2024-07-04,2026-06-11,20,34,595164.62,3,4,4,344,Loyal Customers
+800,Sample Customer 0800,2024-09-06,2026-06-26,5,33,596024.13,5,4,4,544,Champions
+87,Sample Customer 0087,2024-07-08,2026-06-04,27,37,596065.74,2,5,4,254,Loyal Customers
+146,Sample Customer 0146,2024-07-16,2026-06-03,28,36,596711.83,2,4,4,244,Loyal Customers
+17,Sample Customer 0017,2024-07-01,2026-06-22,9,34,596765.22,4,4,4,444,Champions
+771,Sample Customer 0771,2024-07-05,2026-06-19,12,41,596887.18,4,5,4,454,Champions
+604,Sample Customer 0604,2024-08-01,2026-06-19,12,32,597181.57,4,4,4,444,Champions
+484,Sample Customer 0484,2024-07-02,2026-06-18,13,38,597315.07,4,5,4,454,Champions
+486,Sample Customer 0486,2024-07-10,2026-06-12,19,32,597566.16,3,3,4,334,Big Spenders
+145,Sample Customer 0145,2024-07-09,2026-06-19,12,37,597692.83,4,5,4,454,Champions
+636,Sample Customer 0636,2024-07-11,2026-05-26,36,33,597925.24,2,4,4,244,Loyal Customers
+272,Sample Customer 0272,2024-07-12,2026-06-05,26,30,598260.18,2,3,4,234,Big Spenders
+97,Sample Customer 0097,2024-07-25,2026-06-22,9,35,598393.67,4,4,4,444,Champions
+766,Sample Customer 0766,2024-07-29,2026-06-22,9,36,598728.59,4,5,4,454,Champions
+337,Sample Customer 0337,2024-07-09,2026-06-23,8,32,599535.31,4,3,4,434,Big Spenders
+376,Sample Customer 0376,2024-07-22,2026-06-26,5,38,599558.43,5,5,4,554,Champions
+608,Sample Customer 0608,2024-07-22,2026-04-17,75,29,599713.33,1,3,4,134,Big Spenders
+493,Sample Customer 0493,2024-07-04,2026-06-17,14,36,600041.83,3,5,4,354,Loyal Customers
+661,Sample Customer 0661,2024-07-04,2026-06-19,12,35,600418.3,4,4,4,444,Champions
+28,Sample Customer 0028,2024-07-18,2026-05-21,41,31,601146.02,1,3,4,134,Big Spenders
+108,Sample Customer 0108,2024-07-11,2026-06-24,7,41,601158.0,4,5,4,454,Champions
+619,Sample Customer 0619,2024-07-05,2026-06-26,5,37,601231.71,5,5,4,554,Champions
+700,Sample Customer 0700,2024-08-08,2026-06-26,5,34,601297.64,5,4,4,544,Champions
+454,Sample Customer 0454,2024-07-03,2026-06-01,30,33,601328.19,2,4,4,244,Loyal Customers
+287,Sample Customer 0287,2024-07-10,2026-06-25,6,35,601539.02,4,4,4,444,Champions
+787,Sample Customer 0787,2024-07-04,2026-06-27,4,37,601595.51,5,5,4,554,Champions
+274,Sample Customer 0274,2024-07-13,2026-06-22,9,32,601712.86,4,3,4,434,Big Spenders
+660,Sample Customer 0660,2024-07-06,2026-06-29,2,32,601877.25,5,4,4,544,Champions
+64,Sample Customer 0064,2024-07-03,2026-05-18,44,28,601950.61,1,2,4,124,Big Spenders
+501,Sample Customer 0501,2024-07-16,2026-06-30,1,35,602304.54,5,4,4,544,Champions
+730,Sample Customer 0730,2024-07-23,2026-06-29,2,35,603429.64,5,4,4,544,Champions
+293,Sample Customer 0293,2024-08-09,2026-06-29,2,37,603445.18,5,5,4,554,Champions
+384,Sample Customer 0384,2024-07-13,2026-06-29,2,36,603481.14,5,5,4,554,Champions
+630,Sample Customer 0630,2024-08-06,2026-06-29,2,30,603685.95,5,3,4,534,Big Spenders
+518,Sample Customer 0518,2024-07-03,2026-06-25,6,32,603733.24,5,3,4,534,Big Spenders
+632,Sample Customer 0632,2024-07-04,2026-06-30,1,35,603769.3,5,4,4,544,Champions
+155,Sample Customer 0155,2024-07-08,2026-06-18,13,33,603930.21,4,4,4,444,Champions
+345,Sample Customer 0345,2024-07-29,2026-06-16,15,38,604699.18,3,5,4,354,Loyal Customers
+699,Sample Customer 0699,2024-07-19,2026-06-03,28,33,604713.83,2,4,4,244,Loyal Customers
+370,Sample Customer 0370,2024-07-06,2026-06-10,21,36,604942.75,3,5,4,354,Loyal Customers
+135,Sample Customer 0135,2024-07-25,2026-06-18,13,37,605127.69,4,5,4,454,Champions
+165,Sample Customer 0165,2024-07-03,2026-05-01,61,34,605392.39,1,4,4,144,Loyal Customers
+31,Sample Customer 0031,2024-07-25,2026-06-06,25,33,605579.47,2,4,4,244,Loyal Customers
+296,Sample Customer 0296,2024-07-09,2026-06-30,1,36,605659.84,5,5,4,554,Champions
+576,Sample Customer 0576,2024-07-16,2026-06-23,8,34,606347.11,4,4,5,445,Champions
+678,Sample Customer 0678,2024-07-01,2026-06-16,15,36,606402.62,3,5,5,355,Loyal Customers
+98,Sample Customer 0098,2024-07-16,2026-06-27,4,34,606895.12,5,4,5,545,Champions
+232,Sample Customer 0232,2024-09-03,2026-06-06,25,34,606992.87,2,4,5,245,Loyal Customers
+572,Sample Customer 0572,2024-07-04,2026-06-27,4,42,607399.99,5,5,5,555,Champions
+492,Sample Customer 0492,2024-07-03,2026-06-16,15,35,607856.76,3,4,5,345,Loyal Customers
+424,Sample Customer 0424,2024-07-11,2026-06-20,11,34,609690.7,4,4,5,445,Champions
+132,Sample Customer 0132,2024-08-10,2026-05-23,39,39,609854.69,1,5,5,155,Loyal Customers
+463,Sample Customer 0463,2024-07-19,2026-06-27,4,33,611604.07,5,4,5,545,Champions
+590,Sample Customer 0590,2024-07-18,2026-06-26,5,32,612690.78,5,4,5,545,Champions
+763,Sample Customer 0763,2024-07-10,2026-06-01,30,39,612807.81,2,5,5,255,Loyal Customers
+104,Sample Customer 0104,2024-07-17,2026-06-27,4,37,612922.63,5,5,5,555,Champions
+22,Sample Customer 0022,2024-07-04,2026-04-30,62,31,613658.09,1,3,5,135,Big Spenders
+171,Sample Customer 0171,2024-07-10,2026-06-06,25,36,613776.73,2,5,5,255,Loyal Customers
+504,Sample Customer 0504,2024-07-26,2026-06-02,29,36,614331.01,2,5,5,255,Loyal Customers
+609,Sample Customer 0609,2024-07-01,2026-06-30,1,31,615171.38,5,3,5,535,Big Spenders
+737,Sample Customer 0737,2024-09-19,2026-06-29,2,34,615256.73,5,4,5,545,Champions
+477,Sample Customer 0477,2024-08-05,2026-06-26,5,35,615495.85,5,4,5,545,Champions
+309,Sample Customer 0309,2024-07-09,2026-05-23,39,35,616038.0,2,4,5,245,Loyal Customers
+785,Sample Customer 0785,2024-07-04,2026-06-12,19,38,616231.24,3,5,5,355,Loyal Customers
+729,Sample Customer 0729,2024-07-31,2026-06-30,1,36,616853.58,5,5,5,555,Champions
+79,Sample Customer 0079,2024-09-02,2026-06-29,2,37,618885.0,5,5,5,555,Champions
+267,Sample Customer 0267,2024-07-05,2026-06-08,23,35,619337.91,2,4,5,245,Loyal Customers
+547,Sample Customer 0547,2024-07-02,2026-05-30,32,35,619505.49,2,4,5,245,Loyal Customers
+40,Sample Customer 0040,2024-07-12,2026-06-29,2,36,619760.79,5,4,5,545,Champions
+541,Sample Customer 0541,2024-07-05,2026-06-19,12,36,620544.61,4,5,5,455,Champions
+95,Sample Customer 0095,2024-07-01,2026-06-18,13,38,620668.23,4,5,5,455,Champions
+118,Sample Customer 0118,2024-07-11,2026-06-16,15,32,621420.49,3,3,5,335,Big Spenders
+670,Sample Customer 0670,2024-07-22,2026-06-12,19,32,621617.08,3,4,5,345,Loyal Customers
+393,Sample Customer 0393,2024-08-14,2026-06-26,5,36,621961.39,5,5,5,555,Champions
+219,Sample Customer 0219,2024-07-03,2026-05-05,57,35,622260.13,1,4,5,145,Loyal Customers
+271,Sample Customer 0271,2024-07-08,2026-05-29,33,39,622357.94,2,5,5,255,Loyal Customers
+408,Sample Customer 0408,2024-07-15,2026-06-15,16,40,622961.31,3,5,5,355,Loyal Customers
+798,Sample Customer 0798,2024-07-02,2026-06-29,2,35,623720.29,5,4,5,545,Champions
+410,Sample Customer 0410,2024-07-27,2026-05-18,44,34,625001.45,1,4,5,145,Loyal Customers
+645,Sample Customer 0645,2024-07-09,2026-06-16,15,33,626118.37,3,4,5,345,Loyal Customers
+149,Sample Customer 0149,2024-07-05,2026-06-17,14,36,626197.85,3,5,5,355,Loyal Customers
+570,Sample Customer 0570,2024-07-03,2026-05-26,36,34,626283.53,2,4,5,245,Loyal Customers
+385,Sample Customer 0385,2024-07-18,2026-06-24,7,36,627014.25,4,5,5,455,Champions
+38,Sample Customer 0038,2024-07-17,2026-06-17,14,33,627041.08,3,4,5,345,Loyal Customers
+431,Sample Customer 0431,2024-07-13,2026-05-05,57,33,627091.26,1,4,5,145,Loyal Customers
+768,Sample Customer 0768,2024-07-05,2026-06-30,1,35,628697.04,5,4,5,545,Champions
+689,Sample Customer 0689,2024-07-12,2026-06-25,6,36,629619.84,5,5,5,555,Champions
+637,Sample Customer 0637,2024-08-30,2026-06-30,1,33,629823.43,5,4,5,545,Champions
+284,Sample Customer 0284,2024-07-18,2026-05-20,42,40,630637.95,1,5,5,155,Loyal Customers
+283,Sample Customer 0283,2024-07-04,2026-06-13,18,39,631106.68,3,5,5,355,Loyal Customers
+166,Sample Customer 0166,2024-09-03,2026-05-06,56,36,631184.09,1,5,5,155,Loyal Customers
+204,Sample Customer 0204,2024-08-19,2026-06-29,2,36,632412.59,5,5,5,555,Champions
+778,Sample Customer 0778,2024-07-08,2026-05-30,32,35,632672.08,2,4,5,245,Loyal Customers
+181,Sample Customer 0181,2024-08-31,2026-06-22,9,37,632940.27,4,5,5,455,Champions
+692,Sample Customer 0692,2024-07-03,2026-06-16,15,39,632981.46,3,5,5,355,Loyal Customers
+160,Sample Customer 0160,2024-07-31,2026-06-19,12,37,634552.35,4,5,5,455,Champions
+625,Sample Customer 0625,2024-07-13,2026-04-25,67,32,634709.8,1,4,5,145,Loyal Customers
+89,Sample Customer 0089,2024-09-16,2026-06-15,16,36,634950.24,3,4,5,345,Loyal Customers
+308,Sample Customer 0308,2024-07-12,2026-06-29,2,38,636032.79,5,5,5,555,Champions
+347,Sample Customer 0347,2024-07-06,2026-06-24,7,34,638091.38,4,4,5,445,Champions
+597,Sample Customer 0597,2024-07-08,2026-06-18,13,39,639064.09,4,5,5,455,Champions
+638,Sample Customer 0638,2024-07-29,2026-06-11,20,34,639434.23,3,4,5,345,Loyal Customers
+748,Sample Customer 0748,2024-07-29,2026-06-24,7,35,640012.18,4,4,5,445,Champions
+128,Sample Customer 0128,2024-08-05,2026-06-30,1,35,640737.51,5,4,5,545,Champions
+691,Sample Customer 0691,2024-07-19,2026-06-17,14,39,641386.87,3,5,5,355,Loyal Customers
+506,Sample Customer 0506,2024-07-11,2026-06-25,6,37,642103.15,5,5,5,555,Champions
+487,Sample Customer 0487,2024-07-06,2026-06-30,1,42,642611.18,5,5,5,555,Champions
+179,Sample Customer 0179,2024-07-20,2026-06-22,9,36,642726.51,4,5,5,455,Champions
+140,Sample Customer 0140,2024-07-02,2026-05-20,42,41,642955.07,1,5,5,155,Loyal Customers
+224,Sample Customer 0224,2024-07-03,2026-06-08,23,37,643621.81,2,5,5,255,Loyal Customers
+542,Sample Customer 0542,2024-07-16,2026-06-06,25,37,643920.22,2,5,5,255,Loyal Customers
+712,Sample Customer 0712,2024-07-06,2026-04-28,64,37,644643.79,1,5,5,155,Loyal Customers
+226,Sample Customer 0226,2024-07-10,2026-06-26,5,30,645110.98,5,3,5,535,Big Spenders
+147,Sample Customer 0147,2024-07-12,2026-06-23,8,35,646644.42,4,4,5,445,Champions
+531,Sample Customer 0531,2024-07-12,2026-06-02,29,42,647255.62,2,5,5,255,Loyal Customers
+554,Sample Customer 0554,2024-07-29,2026-06-30,1,34,648220.6,5,4,5,545,Champions
+388,Sample Customer 0388,2024-11-11,2026-06-24,7,30,648248.33,4,3,5,435,Big Spenders
+426,Sample Customer 0426,2024-07-04,2026-06-26,5,36,651311.31,5,5,5,555,Champions
+420,Sample Customer 0420,2024-07-08,2026-06-27,4,40,654030.9,5,5,5,555,Champions
+618,Sample Customer 0618,2024-07-06,2026-05-23,39,41,654876.08,2,5,5,255,Loyal Customers
+594,Sample Customer 0594,2024-07-05,2026-06-22,9,41,656210.0,4,5,5,455,Champions
+681,Sample Customer 0681,2024-07-09,2026-06-29,2,35,658264.19,5,4,5,545,Champions
+461,Sample Customer 0461,2024-07-12,2026-06-13,18,35,658401.33,3,4,5,345,Loyal Customers
+380,Sample Customer 0380,2024-07-30,2026-06-15,16,39,658525.8,3,5,5,355,Loyal Customers
+578,Sample Customer 0578,2024-08-23,2026-06-17,14,32,658966.57,3,4,5,345,Loyal Customers
+749,Sample Customer 0749,2024-07-10,2026-05-19,43,35,659783.35,1,4,5,145,Loyal Customers
+404,Sample Customer 0404,2024-07-20,2026-06-25,6,40,660260.19,5,5,5,555,Champions
+168,Sample Customer 0168,2024-08-09,2026-06-19,12,38,660362.38,4,5,5,455,Champions
+358,Sample Customer 0358,2024-07-18,2026-06-16,15,40,661297.81,3,5,5,355,Loyal Customers
+175,Sample Customer 0175,2024-07-25,2026-06-11,20,38,661619.97,3,5,5,355,Loyal Customers
+60,Sample Customer 0060,2024-07-01,2026-06-22,9,34,665490.67,4,4,5,445,Champions
+52,Sample Customer 0052,2024-07-17,2026-05-30,32,40,667491.77,2,5,5,255,Loyal Customers
+85,Sample Customer 0085,2024-07-06,2026-04-06,86,38,667737.96,1,5,5,155,Loyal Customers
+780,Sample Customer 0780,2024-07-01,2026-06-24,7,41,668012.79,4,5,5,455,Champions
+535,Sample Customer 0535,2024-09-04,2026-04-28,64,38,669498.2,1,5,5,155,Loyal Customers
+731,Sample Customer 0731,2024-07-08,2026-06-04,27,44,669802.87,2,5,5,255,Loyal Customers
+767,Sample Customer 0767,2024-07-20,2026-06-09,22,38,669842.24,3,5,5,355,Loyal Customers
+111,Sample Customer 0111,2024-08-01,2026-06-22,9,37,670641.97,4,5,5,455,Champions
+361,Sample Customer 0361,2024-07-06,2026-06-24,7,31,671736.54,4,3,5,435,Big Spenders
+311,Sample Customer 0311,2024-08-31,2026-06-09,22,39,672531.89,3,5,5,355,Loyal Customers
+285,Sample Customer 0285,2024-07-05,2026-06-11,20,37,673401.49,3,5,5,355,Loyal Customers
+513,Sample Customer 0513,2024-07-30,2026-06-30,1,39,674447.52,5,5,5,555,Champions
+605,Sample Customer 0605,2024-08-14,2026-06-02,29,38,674520.54,2,5,5,255,Loyal Customers
+740,Sample Customer 0740,2024-07-12,2026-06-16,15,35,675614.81,3,4,5,345,Loyal Customers
+669,Sample Customer 0669,2024-07-13,2026-06-24,7,40,675898.41,4,5,5,455,Champions
+449,Sample Customer 0449,2024-07-15,2026-06-25,6,43,677677.0,5,5,5,555,Champions
+366,Sample Customer 0366,2024-07-29,2026-06-19,12,38,678783.03,4,5,5,455,Champions
+90,Sample Customer 0090,2024-07-10,2026-06-17,14,38,684305.89,3,5,5,355,Loyal Customers
+12,Sample Customer 0012,2024-07-27,2026-06-06,25,34,684704.78,2,4,5,245,Loyal Customers
+180,Sample Customer 0180,2024-07-01,2026-06-15,16,37,684880.88,3,5,5,355,Loyal Customers
+45,Sample Customer 0045,2024-07-09,2026-05-30,32,33,685647.52,2,4,5,245,Loyal Customers
+765,Sample Customer 0765,2024-07-05,2026-05-20,42,41,687129.29,1,5,5,155,Loyal Customers
+34,Sample Customer 0034,2024-07-03,2026-03-21,102,42,687166.02,1,5,5,155,Loyal Customers
+379,Sample Customer 0379,2024-07-12,2026-04-27,65,34,687690.86,1,4,5,145,Loyal Customers
+260,Sample Customer 0260,2024-07-15,2026-06-25,6,42,688504.91,4,5,5,455,Champions
+331,Sample Customer 0331,2024-07-04,2026-06-23,8,42,688799.62,4,5,5,455,Champions
+14,Sample Customer 0014,2024-11-09,2026-06-26,5,33,690498.42,5,4,5,545,Champions
+476,Sample Customer 0476,2024-07-27,2026-06-06,25,42,691243.55,2,5,5,255,Loyal Customers
+176,Sample Customer 0176,2024-07-06,2026-05-29,33,41,693592.68,2,5,5,255,Loyal Customers
+205,Sample Customer 0205,2024-07-02,2026-06-19,12,41,695777.11,4,5,5,455,Champions
+63,Sample Customer 0063,2024-07-01,2026-06-09,22,39,696863.22,3,5,5,355,Loyal Customers
+94,Sample Customer 0094,2024-07-09,2026-06-25,6,39,696984.64,4,5,5,455,Champions
+350,Sample Customer 0350,2024-08-31,2026-06-12,19,36,699440.29,3,5,5,355,Loyal Customers
+519,Sample Customer 0519,2024-07-15,2026-06-30,1,37,699756.7,5,5,5,555,Champions
+162,Sample Customer 0162,2024-07-18,2026-06-11,20,38,700644.77,3,5,5,355,Loyal Customers
+398,Sample Customer 0398,2024-07-02,2026-06-15,16,38,701472.2,3,5,5,355,Loyal Customers
+752,Sample Customer 0752,2024-07-11,2026-06-02,29,39,703726.34,2,5,5,255,Loyal Customers
+192,Sample Customer 0192,2024-07-02,2026-06-17,14,37,703804.56,3,5,5,355,Loyal Customers
+389,Sample Customer 0389,2024-07-06,2026-05-25,37,37,704769.47,2,5,5,255,Loyal Customers
+169,Sample Customer 0169,2024-07-02,2026-06-19,12,41,711732.76,4,5,5,455,Champions
+571,Sample Customer 0571,2024-07-01,2026-06-24,7,38,714777.43,4,5,5,455,Champions
+304,Sample Customer 0304,2024-09-14,2026-06-04,27,39,716872.06,2,5,5,255,Loyal Customers
+601,Sample Customer 0601,2024-07-12,2026-06-02,29,41,717735.56,2,5,5,255,Loyal Customers
+138,Sample Customer 0138,2024-07-06,2026-06-16,15,47,725220.89,3,5,5,355,Loyal Customers
+657,Sample Customer 0657,2024-09-06,2026-06-27,4,42,729490.94,5,5,5,555,Champions
+640,Sample Customer 0640,2024-07-05,2026-06-16,15,37,729755.04,3,5,5,355,Loyal Customers
+80,Sample Customer 0080,2024-07-26,2026-04-16,76,37,730294.77,1,5,5,155,Loyal Customers
+15,Sample Customer 0015,2024-07-06,2026-06-27,4,37,731235.01,5,5,5,555,Champions
+635,Sample Customer 0635,2024-08-06,2026-06-29,2,40,733801.95,5,5,5,555,Champions
+672,Sample Customer 0672,2024-07-13,2026-06-11,20,43,735329.42,3,5,5,355,Loyal Customers
+654,Sample Customer 0654,2024-07-29,2026-06-23,8,41,735475.24,4,5,5,455,Champions
+44,Sample Customer 0044,2024-07-04,2026-05-23,39,41,735503.54,1,5,5,155,Loyal Customers
+315,Sample Customer 0315,2024-07-31,2026-06-20,11,43,736770.75,4,5,5,455,Champions
+256,Sample Customer 0256,2024-07-02,2026-06-11,20,36,736897.08,3,5,5,355,Loyal Customers
+148,Sample Customer 0148,2024-07-19,2026-05-29,33,38,736921.34,2,5,5,255,Loyal Customers
+61,Sample Customer 0061,2024-07-22,2026-06-17,14,38,737524.45,3,5,5,355,Loyal Customers
+705,Sample Customer 0705,2024-07-11,2026-06-26,5,39,738160.27,5,5,5,555,Champions
+451,Sample Customer 0451,2024-07-05,2026-06-17,14,39,741399.69,3,5,5,355,Loyal Customers
+491,Sample Customer 0491,2024-07-02,2026-06-22,9,39,746372.33,4,5,5,455,Champions
+652,Sample Customer 0652,2024-07-13,2026-06-30,1,40,749420.3,5,5,5,555,Champions
+567,Sample Customer 0567,2024-07-03,2026-05-27,35,45,756944.69,2,5,5,255,Loyal Customers
+257,Sample Customer 0257,2024-07-04,2026-06-30,1,44,769521.74,5,5,5,555,Champions
+276,Sample Customer 0276,2024-07-05,2026-06-08,23,45,772013.93,2,5,5,255,Loyal Customers
+303,Sample Customer 0303,2024-07-02,2026-05-28,34,40,775992.01,2,5,5,255,Loyal Customers
+282,Sample Customer 0282,2024-07-05,2026-06-22,9,45,777270.77,4,5,5,455,Champions
+82,Sample Customer 0082,2024-07-05,2026-06-24,7,44,786545.23,4,5,5,455,Champions
+611,Sample Customer 0611,2024-08-19,2026-06-20,11,43,789299.19,4,5,5,455,Champions
+648,Sample Customer 0648,2024-07-16,2026-06-30,1,37,792274.27,5,5,5,555,Champions
+77,Sample Customer 0077,2024-07-02,2026-06-16,15,45,794806.14,3,5,5,355,Loyal Customers
+569,Sample Customer 0569,2024-08-28,2026-06-29,2,48,796569.32,5,5,5,555,Champions
+354,Sample Customer 0354,2024-07-13,2026-06-05,26,37,799650.49,2,5,5,255,Loyal Customers
+683,Sample Customer 0683,2024-07-12,2026-06-29,2,46,799693.54,5,5,5,555,Champions
+589,Sample Customer 0589,2024-08-29,2026-06-05,26,49,810279.96,2,5,5,255,Loyal Customers
+707,Sample Customer 0707,2024-07-18,2026-06-30,1,46,810651.58,5,5,5,555,Champions
