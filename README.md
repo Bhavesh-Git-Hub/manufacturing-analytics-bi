@@ -1,4 +1,4 @@
-# ### [End-to-End Manufacturing Analytics & Business Intelligence Solution](https://github.com/Bhavesh-Git-Hub/manufacturing-analytics-bi)
+#### [End-to-End Manufacturing Analytics & Business Intelligence Solution](https://github.com/Bhavesh-Git-Hub/manufacturing-analytics-bi)
 **MySQL · SQL · Python · Pandas · Power BI · DAX**
 
 An independent analytics portfolio project for a simulated precast concrete and construction materials manufacturer. The solution connects operational data, financial KPIs and management reporting across nine business areas, demonstrating the full workflow from relational database design to business intelligence.
